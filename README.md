@@ -38,7 +38,7 @@ but listed for completeness). All verified unused against websites/*/index.html 
 immediately before download, and visually confirmed to match their alt text.
 
 - photo-1731168273756-e02cae42265b — hero + og:image (handyman working at a bench)
-- photo-1676630656246-3047520adfdf — Handyman & Home Repairs card
+- photo-1623161551706-318825cd18ef — Handyman & Home Repairs card (cordless drill on interior wall)
 - photo-1661045327753-3f2a047d00a4 — Plumbing Repairs card (kitchen sink/faucet)
 - photo-1576503963299-fcd31822b523 — Electrical & Ceiling Fans card
 - photo-1522061541612-28ef361a3045 — Tile & Flooring card
